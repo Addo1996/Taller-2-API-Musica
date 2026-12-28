@@ -1,0 +1,36 @@
+{
+  "name": "taller-2-api-musica",
+  "version": "1.0.0",
+  "description": "Desarrollo de una API REST para gestionar un catálogo de música, utilizando Node.js, TypeScript, Express y Prisma ORM con PostgreSQL.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Addo1996/Taller-2-API-Musica.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Addo1996/Taller-2-API-Musica/issues"
+  },
+  "homepage": "https://github.com/Addo1996/Taller-2-API-Musica#readme",
+  "dependencies": {
+    "@prisma/client": "^6.19.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "prisma": "^6.19.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
